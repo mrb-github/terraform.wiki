@@ -1,3 +1,9 @@
+Command: terraform import aws_mq_broker.crypto-broker-V2 XXXXXXXXX
+
+and the content of the config file is:
+resource "aws_mq_broker" "crypto-broker-V2" {
+       name = "crypto-broker-V2"
+}
 
 
 `provider "aws" {`
